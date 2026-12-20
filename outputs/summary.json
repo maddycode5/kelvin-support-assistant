@@ -1,0 +1,54 @@
+{
+  "total": 24,
+  "unique_ids": 24,
+  "primary_intent": {
+    "TECHNICIAN_ARRIVAL": 3,
+    "REFUND_REQUEST": 2,
+    "REPEATED_SERVICE_FAILURE": 1,
+    "SERVICE_STATUS": 7,
+    "VENDOR_INVOICE": 1,
+    "WARRANTY_DOCUMENTS": 1,
+    "APPOINTMENT_CONFIRMATION": 3,
+    "PRODUCT_SAFETY": 1,
+    "CANCELLATION_REQUEST": 1,
+    "GENERAL_COMPLAINT": 1,
+    "SALES_PROMOTION": 1,
+    "TECHNICIAN_MISCONDUCT": 1,
+    "INSTALLATION_REQUEST": 1
+  },
+  "risk_level": {
+    "LOW": 12,
+    "MEDIUM": 7,
+    "HIGH": 4,
+    "CRITICAL": 1
+  },
+  "action": {
+    "DRAFT_REPLY": 9,
+    "ROUTE_TO_REFUNDS": 2,
+    "HUMAN_REVIEW": 4,
+    "ROUTE_TO_ACCOUNTS": 1,
+    "GROUP_FOLLOW_UP": 2,
+    "RESTRICTED_REVIEW": 1,
+    "URGENT_ESCALATION": 1,
+    "REQUEST_CLARIFICATION": 2,
+    "IGNORE_PROMOTION": 1,
+    "ROUTE_TO_BOOKING": 1
+  },
+  "ticket_lookup_status": {
+    "MATCHED": 16,
+    "NOT_APPLICABLE": 6,
+    "INVALID_FORMAT": 1,
+    "NOT_FOUND": 1
+  },
+  "drafts": 13,
+  "active_drafts": 10,
+  "escalations": 5,
+  "sensitive": 2,
+  "follow_ups": 3,
+  "missing_references": 0,
+  "invalid_references": 1,
+  "absent_records": 1,
+  "automation_candidates": 7,
+  "failures": 0,
+  "external_emails_sent": 0
+}
